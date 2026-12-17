@@ -1,0 +1,16 @@
+{
+  "name": "canzo-kal",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "One-encounter third-person browser action game set in Ember Valley.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
